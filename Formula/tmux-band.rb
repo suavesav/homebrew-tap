@@ -1,8 +1,8 @@
 class TmuxBand < Formula
   desc "Sidebar for Claude Code sessions in tmux: working, done, or waiting on you"
   homepage "https://github.com/suavesav/tmux-band"
-  url "https://github.com/suavesav/tmux-band/archive/refs/tags/v0.4.0.tar.gz"
-  sha256 "70617ed7199cb2773c44bee005cd81260ac48842d690e5fc5e92e560684cc093"
+  url "https://github.com/suavesav/tmux-band/archive/refs/tags/v0.5.0.tar.gz"
+  sha256 "bc506a8757163c2e1e038691a225dd6f15fcba7ec39bc9bc25d2cc52d846c3d7"
   license "MIT"
 
   depends_on "tmux"
